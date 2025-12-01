@@ -1,0 +1,10 @@
+# Ignorar archivos de entornos virtuales
+venv/
+__pycache__/
+
+# Ignorar la clave de API (MUY IMPORTANTE)
+.env
+
+# Ignorar logs, archivos de prueba, etc.
+*.log
+*.pyc
